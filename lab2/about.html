@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/fonts.css">
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/style.css">
+  <title>О компании — Nexcent</title>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <img class="logo__full" src="assets/images/nexcent-logo.png" alt="Nexcent">
+      </a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+      <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+          <li class="nav__item"><a class="nav__link" href="tours.html">Features</a></li>
+          <li class="nav__item"><a class="nav__link nav__link_active" href="about.html" aria-current="page">Community</a></li>
+          <li class="nav__item"><a class="nav__link" href="contacts.html">Contacts</a></li>
+        </ul>
+      </nav>
+      <a class="button button_theme_primary button_size_s header__cta" href="contacts.html#register-form">
+        <span>Register Now</span>
+        <img class="button__icon" src="assets/images/icon-arrow-right.svg" alt="" aria-hidden="true">
+      </a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="section section_surface_silver" aria-labelledby="about-heading">
+      <div class="container">
+        <h1 class="section__title" id="about-heading">О компании</h1>
+        <p class="section__subtitle">Команда, структура и принципы организации поездок.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="company-overview">
+      <div class="container split-block">
+        <div class="split-block__media">
+          <img class="split-block__image" src="assets/images/community-team.jpg" alt="Команда сообщества и агентства">
+        </div>
+        <div class="split-block__content">
+          <h2 class="section__title" id="company-overview">О нашем агентстве</h2>
+          <p class="split-block__text">Мы организуем групповые и индивидуальные поездки, объединяя продуманную логистику, понятные условия и удобное сопровождение клиентов.</p>
+          <ul class="bullet-list">
+            <li>Проверенные маршруты и расписание заездов</li>
+            <li>Прозрачные условия бронирования и оплаты</li>
+            <li>Поддержка участников до и во время поездки</li>
+          </ul>
+          <a class="button button_theme_primary" href="contacts.html">Связаться с нами</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo logo_theme_dark" href="index.html">
+          <img class="logo__footer-icon" src="assets/images/nexcent-footer-icon.png" alt="" aria-hidden="true">
+          <span class="logo__text">Nexcent</span>
+        </a>
+        <p class="footer__copy">Copyright &copy; 2026 Nexcent Ltd.<br>All rights reserved</p>
+        <address class="footer__address">
+          <span>2419 Westwood Blvd, Los Angeles</span><br>
+          <a class="footer__link" href="tel:+13105550194">+1 (310) 555-0194</a><br>
+          <a class="footer__link" href="mailto:hello@nexcent.example">hello@nexcent.example</a>
+        </address>
+        <ul class="footer__socials">
+          <li><a class="footer__social-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/images/social-instagram.png" alt="" aria-hidden="true"></a></li>
+          <li><a class="footer__social-link" href="https://dribbble.com" target="_blank" rel="noopener noreferrer" aria-label="Dribbble"><img src="assets/images/social-dribbble.png" alt="" aria-hidden="true"></a></li>
+          <li><a class="footer__social-link" href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><img src="assets/images/social-twitter.png" alt="" aria-hidden="true"></a></li>
+          <li><a class="footer__social-link" href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="assets/images/social-youtube.png" alt="" aria-hidden="true"></a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__heading">Company</h2>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="index.html">Home</a></li>
+          <li><a class="footer__link" href="tours.html">Tours &amp; Packages</a></li>
+          <li><a class="footer__link" href="about.html">About us</a></li>
+          <li><a class="footer__link" href="contacts.html">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__heading">Support</h2>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="contacts.html#feedback-form">Help center</a></li>
+          <li><a class="footer__link" href="contacts.html#register-form">Terms of service</a></li>
+          <li><a class="footer__link" href="contacts.html#feedback-form">Privacy policy</a></li>
+          <li><a class="footer__link" href="contacts.html#login-form">Member login</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__heading">Stay up to date</h2>
+        <form class="newsletter" id="footer-subscribe-form" action="#footer-subscribe-form" method="post">
+          <label class="visually-hidden" for="footer-email">Your email address</label>
+          <div class="newsletter__box">
+            <input class="newsletter__input" id="footer-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
+            <button class="newsletter__submit" type="submit" aria-label="Subscribe">
+              <img src="assets/images/icon-send.svg" alt="" aria-hidden="true">
+            </button>
+          </div>
+          <p class="newsletter__status" id="footer-subscribe-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </footer>
+  <script src="scripts/main.js"></script>
+</body>
+</html>

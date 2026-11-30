@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/fonts.css">
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/style.css">
+  <title>Туры — Nexcent</title>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <img class="logo__full" src="assets/images/nexcent-logo.png" alt="Nexcent">
+      </a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+      <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+          <li class="nav__item"><a class="nav__link nav__link_active" href="tours.html" aria-current="page">Features</a></li>
+          <li class="nav__item"><a class="nav__link" href="about.html">Community</a></li>
+          <li class="nav__item"><a class="nav__link" href="contacts.html">Contacts</a></li>
+        </ul>
+      </nav>
+      <a class="button button_theme_primary button_size_s header__cta" href="contacts.html#register-form">
+        <span>Register Now</span>
+        <img class="button__icon" src="assets/images/icon-arrow-right.svg" alt="" aria-hidden="true">
+      </a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="section section_surface_silver" aria-labelledby="tours-heading">
+      <div class="container">
+        <h1 class="section__title" id="tours-heading">Туры и маршруты</h1>
+        <p class="section__subtitle">Три категории путешествий: по 3 предложения в каждой категории.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cat-expeditions">
+      <div class="container">
+        <h2 class="section__title" id="cat-expeditions">Экспедиции и горы</h2>
+        <div class="catalog-grid">
+          <article class="tour-card tour-card_featured">
+            <img class="tour-card__image" src="assets/images/tour-mountain-1.jpg" alt="Горный маршрут 1">
+            <h3 class="tour-card__title">Маршрут горный 1</h3>
+            <p class="tour-card__text">5 дней, групповой маршрут с сопровождением инструктора.</p>
+            <p class="tour-card__price">45 000 ₽</p>
+            <button class="button button_theme_primary tour-card__btn" type="button" data-tour="Маршрут горный 1">Забронировать</button>
+          </article>
+          <article class="tour-card">
+            <img class="tour-card__image" src="assets/images/tour-mountain-2.jpg" alt="Горный маршрут 2">
+            <h3 class="tour-card__title">Маршрут горный 2</h3>
+            <p class="tour-card__text">7 дней, панорамные тропы и проживание в горных домах.</p>
+            <p class="tour-card__price">58 000 ₽</p>
+            <button class="button button_theme_primary tour-card__btn" type="button" data-tour="Маршрут горный 2">Забронировать</button>
+          </article>
+          <article class="tour-card">
+            <img class="tour-card__image" src="assets/images/tour-mountain-3.jpg" alt="Горный маршрут 3">
+            <h3 class="tour-card__title">Маршрут горный 3</h3>
+            <p class="tour-card__text">6 дней, активный трекинг и видовые площадки.</p>
+            <p class="tour-card__price">52 000 ₽</p>
+            <button class="button button_theme_primary tour-card__btn" type="button" data-tour="Маршрут горный 3">Забронировать</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section_surface_silver" aria-labelledby="cat-coast">
+      <div class="container">
+        <h2 class="section__title" id="cat-coast">Побережье и отдых</h2>
+        <div class="catalog-grid">
+          <article class="tour-card">
+            <img class="tour-card__image" src="assets/images/tour-coast-1.jpg" alt="Прибрежный тур 1">
+            <h3 class="tour-card__title">Побережье 1</h3>
+            <p class="tour-card__text">6 дней, размещение у моря и морские прогулки.</p>
+            <p class="tour-card__price">63 000 ₽</p>
+            <button class="button button_theme_primary tour-card__btn" type="button" data-tour="Побережье 1">Забронировать</button>
+          </article>
+          <article class="tour-card">
+            <img class="tour-card__image" src="assets/images/tour-coast-2.jpg" alt="Прибрежный тур 2">
+            <h3 class="tour-card__title">Побережье 2</h3>
+            <p class="tour-card__text">5 дней, спокойный отдых и прогулки по набережным.</p>
+            <p class="tour-card__price">49 000 ₽</p>
+            <button class="button button_theme_primary tour-card__btn" type="button" data-tour="Побережье 2">Забронировать</button>
+          </article>
+          <article class="tour-card">
+            <img class="tour-card__image" src="assets/images/tour-coast-3.jpg" alt="Прибрежный тур 3">
+            <h3 class="tour-card__title">Побережье 3</h3>
+            <p class="tour-card__text">8 дней, расширенная программа вдоль залива.</p>
+            <p class="tour-card__price">76 000 ₽</p>
+            <button class="button button_theme_primary tour-card__btn" type="button" data-tour="Побережье 3">Забронировать</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cat-city">
+      <div class="container">
+        <h2 class="section__title" id="cat-city">Городские и короткие туры</h2>
+        <div class="catalog-grid">
+          <article class="tour-card">
+            <img class="tour-card__image" src="assets/images/tour-city-1.jpg" alt="Городской маршрут 1">
+            <h3 class="tour-card__title">Городской тур 1</h3>
+            <p class="tour-card__text">3 дня, архитектура, музеи и прогулочные маршруты.</p>
+            <p class="tour-card__price">24 000 ₽</p>
+            <button class="button button_theme_primary tour-card__btn" type="button" data-tour="Городской тур 1">Забронировать</button>
+          </article>
+          <article class="tour-card">
+            <img class="tour-card__image" src="assets/images/tour-city-2.jpg" alt="Городской маршрут 2">
+            <h3 class="tour-card__title">Городской тур 2</h3>
+            <p class="tour-card__text">4 дня, исторический центр и локальные точки.</p>
+            <p class="tour-card__price">31 000 ₽</p>
+            <button class="button button_theme_primary tour-card__btn" type="button" data-tour="Городской тур 2">Забронировать</button>
+          </article>
+          <article class="tour-card">
+            <img class="tour-card__image" src="assets/images/tour-city-3.jpg" alt="Городской маршрут 3">
+            <h3 class="tour-card__title">Городской тур 3</h3>
+            <p class="tour-card__text">3 дня, поездка выходного дня с трансфером.</p>
+            <p class="tour-card__price">26 500 ₽</p>
+            <button class="button button_theme_primary tour-card__btn" type="button" data-tour="Городской тур 3">Забронировать</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section_surface_silver" aria-labelledby="schedule-heading">
+      <div class="container">
+        <h2 class="section__title" id="schedule-heading">Расписание заездов</h2>
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th scope="col">Тур</th>
+                <th scope="col">Даты</th>
+                <th scope="col">Длительность</th>
+                <th scope="col">Стоимость</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Маршрут горный 1</th>
+                <td>05.06.2026 – 09.06.2026</td>
+                <td>5 дней</td>
+                <td>45 000 ₽</td>
+              </tr>
+              <tr>
+                <th scope="row">Побережье 1</th>
+                <td>15.06.2026 – 20.06.2026</td>
+                <td>6 дней</td>
+                <td>63 000 ₽</td>
+              </tr>
+              <tr>
+                <th scope="row">Городской тур 1</th>
+                <td>26.06.2026 – 28.06.2026</td>
+                <td>3 дня</td>
+                <td>24 000 ₽</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="booking-steps-heading">
+      <div class="container">
+        <h2 class="section__title" id="booking-steps-heading">Шаги бронирования</h2>
+        <ol class="ordered-list">
+          <li>Выберите подходящий тур в одной из категорий.</li>
+          <li>Нажмите кнопку бронирования или перейдите в форму обратной связи.</li>
+          <li>Укажите контактные данные и подтвердите заявку.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo logo_theme_dark" href="index.html">
+          <img class="logo__footer-icon" src="assets/images/nexcent-footer-icon.png" alt="" aria-hidden="true">
+          <span class="logo__text">Nexcent</span>
+        </a>
+        <p class="footer__copy">Copyright &copy; 2026 Nexcent Ltd.<br>All rights reserved</p>
+        <address class="footer__address">
+          <span>2419 Westwood Blvd, Los Angeles</span><br>
+          <a class="footer__link" href="tel:+13105550194">+1 (310) 555-0194</a><br>
+          <a class="footer__link" href="mailto:hello@nexcent.example">hello@nexcent.example</a>
+        </address>
+        <ul class="footer__socials">
+          <li><a class="footer__social-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/images/social-instagram.png" alt="" aria-hidden="true"></a></li>
+          <li><a class="footer__social-link" href="https://dribbble.com" target="_blank" rel="noopener noreferrer" aria-label="Dribbble"><img src="assets/images/social-dribbble.png" alt="" aria-hidden="true"></a></li>
+          <li><a class="footer__social-link" href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><img src="assets/images/social-twitter.png" alt="" aria-hidden="true"></a></li>
+          <li><a class="footer__social-link" href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="assets/images/social-youtube.png" alt="" aria-hidden="true"></a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__heading">Company</h2>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="index.html">Home</a></li>
+          <li><a class="footer__link" href="tours.html">Tours &amp; Packages</a></li>
+          <li><a class="footer__link" href="about.html">About us</a></li>
+          <li><a class="footer__link" href="contacts.html">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__heading">Support</h2>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="contacts.html#feedback-form">Help center</a></li>
+          <li><a class="footer__link" href="contacts.html#register-form">Terms of service</a></li>
+          <li><a class="footer__link" href="contacts.html#feedback-form">Privacy policy</a></li>
+          <li><a class="footer__link" href="contacts.html#login-form">Member login</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__heading">Stay up to date</h2>
+        <form class="newsletter" id="footer-subscribe-form" action="#footer-subscribe-form" method="post">
+          <label class="visually-hidden" for="footer-email">Your email address</label>
+          <div class="newsletter__box">
+            <input class="newsletter__input" id="footer-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
+            <button class="newsletter__submit" type="submit" aria-label="Subscribe">
+              <img src="assets/images/icon-send.svg" alt="" aria-hidden="true">
+            </button>
+          </div>
+          <p class="newsletter__status" id="footer-subscribe-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </footer>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
